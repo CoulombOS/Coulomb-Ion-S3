@@ -1,0 +1,4191 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "8331f701-8ce2-568f-b17e-df3392fa0956")
+	(paper "A3")
+	(title_block
+		(title "Ion S3   /   Test access and bring-up")
+		(date "2026-12-13")
+		(rev "A3 RC3")
+		(company "Coulomb Team")
+		(comment 1 "Drawn by Anas Wagih")
+		(comment 2 "Review assigned to Anas Wagih")
+		(comment 3 "Review pending / 13 Dec 2026")
+	)
+	(lib_symbols
+		(symbol "ONE:TP1"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TP1"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TP1_0_1"
+				(rectangle
+					(start -5.08 2.54)
+					(end 5.08 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TP1_1_1"
+				(pin passive line
+					(at -8.89 0 0)
+					(length 3.81)
+					(name "TP"
+						(effects
+							(font
+								(size 1.12 1.12)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ONE:TP10"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TP10"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TP10_0_1"
+				(rectangle
+					(start -5.08 2.54)
+					(end 5.08 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TP10_1_1"
+				(pin passive line
+					(at -8.89 0 0)
+					(length 3.81)
+					(name "TP"
+						(effects
+							(font
+								(size 1.12 1.12)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ONE:TP11"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TP11"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TP11_0_1"
+				(rectangle
+					(start -5.08 2.54)
+					(end 5.08 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TP11_1_1"
+				(pin passive line
+					(at -8.89 0 0)
+					(length 3.81)
+					(name "TP"
+						(effects
+							(font
+								(size 1.12 1.12)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ONE:TP12"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TP12"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TP12_0_1"
+				(rectangle
+					(start -5.08 2.54)
+					(end 5.08 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TP12_1_1"
+				(pin passive line
+					(at -8.89 0 0)
+					(length 3.81)
+					(name "TP"
+						(effects
+							(font
+								(size 1.12 1.12)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ONE:TP13"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TP13"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TP13_0_1"
+				(rectangle
+					(start -5.08 2.54)
+					(end 5.08 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TP13_1_1"
+				(pin passive line
+					(at -8.89 0 0)
+					(length 3.81)
+					(name "TP"
+						(effects
+							(font
+								(size 1.12 1.12)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ONE:TP14"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TP14"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TP14_0_1"
+				(rectangle
+					(start -5.08 2.54)
+					(end 5.08 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TP14_1_1"
+				(pin passive line
+					(at -8.89 0 0)
+					(length 3.81)
+					(name "TP"
+						(effects
+							(font
+								(size 1.12 1.12)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ONE:TP15"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TP15"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TP15_0_1"
+				(rectangle
+					(start -5.08 2.54)
+					(end 5.08 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TP15_1_1"
+				(pin passive line
+					(at -8.89 0 0)
+					(length 3.81)
+					(name "TP"
+						(effects
+							(font
+								(size 1.12 1.12)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ONE:TP16"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TP16"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TP16_0_1"
+				(rectangle
+					(start -5.08 2.54)
+					(end 5.08 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TP16_1_1"
+				(pin passive line
+					(at -8.89 0 0)
+					(length 3.81)
+					(name "TP"
+						(effects
+							(font
+								(size 1.12 1.12)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ONE:TP2"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TP2"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TP2_0_1"
+				(rectangle
+					(start -5.08 2.54)
+					(end 5.08 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TP2_1_1"
+				(pin passive line
+					(at -8.89 0 0)
+					(length 3.81)
+					(name "TP"
+						(effects
+							(font
+								(size 1.12 1.12)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ONE:TP3"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TP3"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TP3_0_1"
+				(rectangle
+					(start -5.08 2.54)
+					(end 5.08 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TP3_1_1"
+				(pin passive line
+					(at -8.89 0 0)
+					(length 3.81)
+					(name "TP"
+						(effects
+							(font
+								(size 1.12 1.12)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ONE:TP4"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TP4"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TP4_0_1"
+				(rectangle
+					(start -5.08 2.54)
+					(end 5.08 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TP4_1_1"
+				(pin passive line
+					(at -8.89 0 0)
+					(length 3.81)
+					(name "TP"
+						(effects
+							(font
+								(size 1.12 1.12)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ONE:TP5"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TP5"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TP5_0_1"
+				(rectangle
+					(start -5.08 2.54)
+					(end 5.08 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TP5_1_1"
+				(pin passive line
+					(at -8.89 0 0)
+					(length 3.81)
+					(name "TP"
+						(effects
+							(font
+								(size 1.12 1.12)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ONE:TP6"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TP6"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TP6_0_1"
+				(rectangle
+					(start -5.08 2.54)
+					(end 5.08 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TP6_1_1"
+				(pin passive line
+					(at -8.89 0 0)
+					(length 3.81)
+					(name "TP"
+						(effects
+							(font
+								(size 1.12 1.12)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ONE:TP7"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TP7"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TP7_0_1"
+				(rectangle
+					(start -5.08 2.54)
+					(end 5.08 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TP7_1_1"
+				(pin passive line
+					(at -8.89 0 0)
+					(length 3.81)
+					(name "TP"
+						(effects
+							(font
+								(size 1.12 1.12)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ONE:TP8"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TP8"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TP8_0_1"
+				(rectangle
+					(start -5.08 2.54)
+					(end 5.08 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TP8_1_1"
+				(pin passive line
+					(at -8.89 0 0)
+					(length 3.81)
+					(name "TP"
+						(effects
+							(font
+								(size 1.12 1.12)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ONE:TP9"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TP9"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TP9_0_1"
+				(rectangle
+					(start -5.08 2.54)
+					(end 5.08 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TP9_1_1"
+				(pin passive line
+					(at -8.89 0 0)
+					(length 3.81)
+					(name "TP"
+						(effects
+							(font
+								(size 1.12 1.12)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "13 DEC 2026     /     08   OF   08"
+		(exclude_from_sim no)
+		(at 331.47 280.67 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "07acce96-9d8e-4ecb-99c8-2d6f30f7f256")
+	)
+	(text "Boost input"
+		(exclude_from_sim no)
+		(at 207.01 118.11 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "0f8c0d39-79f8-4869-9d2d-092f59ca2139")
+	)
+	(text "2   Use a current-limited 5 V source. Check SYS and V33."
+		(exclude_from_sim no)
+		(at 20.32 219.71 0)
+		(effects
+			(font
+				(size 1.47 1.47)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "11138977-d890-47d2-969c-b7753e1f3e5b")
+	)
+	(text "Return"
+		(exclude_from_sim no)
+		(at 335.28 163.83 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "1f54e398-f1bc-433d-827c-762bba2bfd6f")
+	)
+	(text "Never power V33, VEXT or VRGB from external headers."
+		(exclude_from_sim no)
+		(at 217.17 265.43 0)
+		(effects
+			(font
+				(size 1.47 1.47)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "278db63d-06a1-484b-9067-fec6329a2c32")
+	)
+	(text "3   Hold SW2, tap SW1, release SW2. Check native USB."
+		(exclude_from_sim no)
+		(at 20.32 231.14 0)
+		(effects
+			(font
+				(size 1.47 1.47)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "316503c2-40ff-402a-a431-3338c88706f2")
+	)
+	(text "07B    Regulation and display"
+		(exclude_from_sim no)
+		(at 148.59 49.53 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 255 73 45 1)
+			)
+			(justify left)
+		)
+		(uuid "34721faa-e61b-4c64-8bf4-6c25405fb812")
+	)
+	(text "Use UART0 at 3.3 V. Connect host RX to TP12 and TX to TP13."
+		(exclude_from_sim no)
+		(at 217.17 219.71 0)
+		(effects
+			(font
+				(size 1.47 1.47)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "36c9a411-5e3d-4142-b56a-9c873c69dcf0")
+	)
+	(text "USB500 limits U3 input. No USB PD or host-current negotiation."
+		(exclude_from_sim no)
+		(at 217.17 208.28 0)
+		(effects
+			(font
+				(size 1.47 1.47)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "386c54dd-89f1-4257-9148-f09f44100e02")
+	)
+	(text "Switched 3.3 V"
+		(exclude_from_sim no)
+		(at 207.01 95.25 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "38a35a6f-ed6f-4cdb-b87e-7557813ea4ec")
+	)
+	(text "Simulate TS faults with TH1 isolated. No live cell."
+		(exclude_from_sim no)
+		(at 217.17 242.57 0)
+		(effects
+			(font
+				(size 1.47 1.47)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "4921a883-c410-4c53-85fd-0afb4864fa32")
+	)
+	(text "COULOMB     /     A3     +     08"
+		(exclude_from_sim no)
+		(at 325.12 21.59 0)
+		(effects
+			(font
+				(size 1.78 1.78)
+				(color 255 73 45 1)
+			)
+			(justify left)
+		)
+		(uuid "4e13517f-fecd-483e-b25d-8a545e250c9a")
+	)
+	(text "COULOMB TEAM    /    Ion S3    +    Engineering sample A3 RC3"
+		(exclude_from_sim no)
+		(at 19.05 280.67 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "4f2dd1e4-5db6-4b1e-b436-146246ccc5ed")
+	)
+	(text "U3 input"
+		(exclude_from_sim no)
+		(at 78.74 118.11 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "5618ada4-5f15-4776-a959-c7a8c4db32ac")
+	)
+	(text "U12 status   /   active low when blocked, referenced to FUSED"
+		(exclude_from_sim no)
+		(at 203.2 179.07 0)
+		(effects
+			(font
+				(size 1.33 1.33)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "5b4ed6b4-6ec1-4239-9161-b0b29c8de85d")
+	)
+	(text "U3 system rail"
+		(exclude_from_sim no)
+		(at 78.74 163.83 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "5df7d929-ef09-4a2c-b541-f6f43cdf015b")
+	)
+	(text "5   Set IO40 low. Select AUTO and raise IO45. Check TP9."
+		(exclude_from_sim no)
+		(at 20.32 254 0)
+		(effects
+			(font
+				(size 1.47 1.47)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "605c131b-bb17-4329-96f0-b272573baccd")
+	)
+	(text "1   Leave J2, J9 and J10 open. Set SW5 to OFF."
+		(exclude_from_sim no)
+		(at 20.32 208.28 0)
+		(effects
+			(font
+				(size 1.47 1.47)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "619d4f7e-3334-49e2-b8cd-3ba97341c4df")
+	)
+	(text "07E    Integration limits"
+		(exclude_from_sim no)
+		(at 217.17 191.77 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 255 73 45 1)
+			)
+			(justify left)
+		)
+		(uuid "678253a5-6567-4301-a363-198f5826787f")
+	)
+	(text "Ion S3   /   Test access and bring-up"
+		(exclude_from_sim no)
+		(at 19.05 21.59 0)
+		(effects
+			(font
+				(size 3.25 3.25)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "6bfc410b-a02b-48e4-9aaf-60c4996cb3c8")
+	)
+	(text "SW5 common"
+		(exclude_from_sim no)
+		(at 207.01 163.83 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "70e40222-c965-4664-b743-8ab6e75d1e80")
+	)
+	(text "6   Send a low-brightness frame. Verify OFF under load."
+		(exclude_from_sim no)
+		(at 20.32 265.43 0)
+		(effects
+			(font
+				(size 1.47 1.47)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "7373fc47-b22c-4277-8d38-dc13c1d4cc11")
+	)
+	(text "J2.1 BAT+   /   J2.2 GND. Verify polarity before use."
+		(exclude_from_sim no)
+		(at 217.17 231.14 0)
+		(effects
+			(font
+				(size 1.47 1.47)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "77f5df7f-275b-42fd-a348-c5d1602a26c8")
+	)
+	(text "UART0 RX"
+		(exclude_from_sim no)
+		(at 335.28 118.11 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "784f06af-4fb2-4bda-9396-e9a4d2c5c42a")
+	)
+	(text "Drawn by Anas Wagih"
+		(exclude_from_sim no)
+		(at 151.13 280.67 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "7bd7035f-b867-4693-b459-2f8f61f64bff")
+	)
+	(text "Board NTC"
+		(exclude_from_sim no)
+		(at 335.28 140.97 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "7d2cd547-f237-4a77-aff2-82b5434948af")
+	)
+	(text "J1 VBUS"
+		(exclude_from_sim no)
+		(at 78.74 95.25 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "811a245f-8d08-4d51-a4d5-598ad269f9fd")
+	)
+	(text "Reviewer   Anas Wagih    /    sign-off pending"
+		(exclude_from_sim no)
+		(at 207.01 280.67 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "8b16ebc7-e598-4520-b925-5dd22bf563af")
+	)
+	(text "Verify charge limits and cell thermal protection."
+		(exclude_from_sim no)
+		(at 217.17 254 0)
+		(effects
+			(font
+				(size 1.47 1.47)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "8dddeb72-56f9-4600-8d2a-50de12f9c742")
+	)
+	(text "Return"
+		(exclude_from_sim no)
+		(at 78.74 72.39 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "8f8803d9-cb5f-4ecf-a4ea-5bb96be486a4")
+	)
+	(text "UART0 TX"
+		(exclude_from_sim no)
+		(at 335.28 95.25 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "9b8f2f74-f2f8-4d11-b8d7-ae7c4a9e9fe2")
+	)
+	(text "3.30 V logic"
+		(exclude_from_sim no)
+		(at 207.01 72.39 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "b3177af0-8a76-4f2b-ba78-611fef6bfc3f")
+	)
+	(text "07C    Recovery and thermal"
+		(exclude_from_sim no)
+		(at 276.86 49.53 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 255 73 45 1)
+			)
+			(justify left)
+		)
+		(uuid "b37a8246-c4de-46f1-9a53-23a5fa37556d")
+	)
+	(text "4.96 V target"
+		(exclude_from_sim no)
+		(at 207.01 140.97 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "d748a6b7-b4ed-4fc7-bbf4-903b8ea6bde0")
+	)
+	(text "J2 positive"
+		(exclude_from_sim no)
+		(at 78.74 140.97 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "e3e8d27e-80bb-4c9e-b2c9-5a031730bf13")
+	)
+	(text "07D    Power-up sequence"
+		(exclude_from_sim no)
+		(at 20.32 191.77 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 255 73 45 1)
+			)
+			(justify left)
+		)
+		(uuid "e79400dc-7296-444a-a8fa-b420bc293dd7")
+	)
+	(text "07A    Source and charger"
+		(exclude_from_sim no)
+		(at 20.32 49.53 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 255 73 45 1)
+			)
+			(justify left)
+		)
+		(uuid "ec8dc9d4-63f6-43b0-b1c4-03df25d21a55")
+	)
+	(text "07    /    1.5 mm copper probe lands    +    DMM reference at TP1    +    attach a protected pack only after rail checks"
+		(exclude_from_sim no)
+		(at 19.05 30.48 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "ee255852-f2b0-401c-8653-37827719d1b0")
+	)
+	(text "Active low"
+		(exclude_from_sim no)
+		(at 335.28 72.39 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "f3c222f7-e47e-4a27-943f-84730e515402")
+	)
+	(text "4   Check U2 at 0x68. Verify PDM with a 2.4 MHz clock."
+		(exclude_from_sim no)
+		(at 20.32 242.57 0)
+		(effects
+			(font
+				(size 1.47 1.47)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "ff0c8ad0-503b-44d4-b5cd-1bc48d40d376")
+	)
+	(wire
+		(pts
+			(xy 177.8 163.83) (xy 173.99 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e8fc456-0788-48d4-929a-344085eae398")
+	)
+	(wire
+		(pts
+			(xy 177.8 72.39) (xy 173.99 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20e56192-f2ec-450d-99f6-124ab0225a17")
+	)
+	(polyline
+		(pts
+			(xy 20.32 54.61) (xy 137.16 54.61)
+		)
+		(stroke
+			(width 0.2)
+			(type default)
+			(color 160 158 157 1)
+		)
+		(uuid "2fff076b-4199-4a54-b5b4-0081d1285c0c")
+	)
+	(wire
+		(pts
+			(xy 177.8 140.97) (xy 173.99 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "374c3c8b-f8e9-4bce-bebb-ad0a01ca7998")
+	)
+	(wire
+		(pts
+			(xy 306.07 95.25) (xy 302.26 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b0312f9-ffba-4184-a968-77c2dd2b21ae")
+	)
+	(wire
+		(pts
+			(xy 49.53 72.39) (xy 45.72 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f1a0a76-72dd-4b7a-af54-c97bc0547632")
+	)
+	(wire
+		(pts
+			(xy 306.07 72.39) (xy 302.26 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47425d5b-99ce-437d-8815-d38d52202147")
+	)
+	(polyline
+		(pts
+			(xy 276.86 54.61) (xy 393.7 54.61)
+		)
+		(stroke
+			(width 0.2)
+			(type default)
+			(color 160 158 157 1)
+		)
+		(uuid "558cf82d-272c-4717-8ae6-c26de04a24e9")
+	)
+	(wire
+		(pts
+			(xy 49.53 140.97) (xy 45.72 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67b95f9f-c49e-4e1e-9593-bb25084a0e94")
+	)
+	(wire
+		(pts
+			(xy 172.72 179.07) (xy 168.91 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85eb05fd-4026-4624-b536-094188a1b2a5")
+	)
+	(polyline
+		(pts
+			(xy 19.05 274.32) (xy 400.05 274.32)
+		)
+		(stroke
+			(width 0.2)
+			(type default)
+			(color 160 158 157 1)
+		)
+		(uuid "8afa5cd8-567d-4478-b663-c5f50bb6cc63")
+	)
+	(polyline
+		(pts
+			(xy 20.32 196.85) (xy 200.66 196.85)
+		)
+		(stroke
+			(width 0.2)
+			(type default)
+			(color 160 158 157 1)
+		)
+		(uuid "8b589cd1-ffc0-4a23-a488-4104ed8588b0")
+	)
+	(polyline
+		(pts
+			(xy 19.05 36.83) (xy 400.05 36.83)
+		)
+		(stroke
+			(width 0.55)
+			(type default)
+			(color 255 73 45 1)
+		)
+		(uuid "8c0d1e17-4135-4e37-a187-6792b638862e")
+	)
+	(wire
+		(pts
+			(xy 49.53 118.11) (xy 45.72 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ea906b4-2cb7-4af0-9981-a9fd0fdbced3")
+	)
+	(polyline
+		(pts
+			(xy 148.59 54.61) (xy 265.43 54.61)
+		)
+		(stroke
+			(width 0.2)
+			(type default)
+			(color 160 158 157 1)
+		)
+		(uuid "9c5e80d4-e4b9-4a8e-ab48-9fe3bde3101d")
+	)
+	(wire
+		(pts
+			(xy 49.53 163.83) (xy 45.72 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e9642b8-ed1b-4794-867e-12a7b416680c")
+	)
+	(wire
+		(pts
+			(xy 177.8 95.25) (xy 173.99 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac4070c6-a5b3-4bfc-96b9-a4f0a5164ea9")
+	)
+	(wire
+		(pts
+			(xy 306.07 163.83) (xy 302.26 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6f559eb-125e-4d2b-b2ad-1b9fee4479df")
+	)
+	(wire
+		(pts
+			(xy 306.07 118.11) (xy 302.26 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d05db230-a55b-4f8f-94d7-125a4670b4f0")
+	)
+	(polyline
+		(pts
+			(xy 217.17 196.85) (xy 396.24 196.85)
+		)
+		(stroke
+			(width 0.2)
+			(type default)
+			(color 160 158 157 1)
+		)
+		(uuid "d77d8b6c-ad31-44ef-afd8-859370886110")
+	)
+	(wire
+		(pts
+			(xy 49.53 95.25) (xy 45.72 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5c88994-bcc0-4c26-876b-119ac5ca7e6e")
+	)
+	(wire
+		(pts
+			(xy 306.07 140.97) (xy 302.26 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f405660a-2194-4b78-8656-a1ed2d52ffe2")
+	)
+	(wire
+		(pts
+			(xy 177.8 118.11) (xy 173.99 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe56b9b9-34a6-497c-bb20-fb5377cc3719")
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 45.72 72.39 180)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify right)
+		)
+		(uuid "0837b847-2783-47e2-ab04-fc6524dfb9d8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.72 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RGB_EN"
+		(shape bidirectional)
+		(at 173.99 163.83 180)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify right)
+		)
+		(uuid "4ffc4b9f-d862-47a2-88be-4357bda24ae2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.99 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RESET"
+		(shape bidirectional)
+		(at 302.26 72.39 180)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify right)
+		)
+		(uuid "5b15e310-2d3f-4125-9ad6-5d08b7432715")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 302.26 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "BAT"
+		(shape bidirectional)
+		(at 45.72 140.97 180)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify right)
+		)
+		(uuid "8b6ca009-22be-4f7d-a03a-1536b3337ea4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.72 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "USB5"
+		(shape bidirectional)
+		(at 45.72 95.25 180)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify right)
+		)
+		(uuid "8d190941-10ad-4b0f-9f97-73cfff10c2c7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.72 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "VRGB"
+		(shape bidirectional)
+		(at 173.99 140.97 180)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify right)
+		)
+		(uuid "8d4d2e92-c8d5-4a08-869e-030b51507d00")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.99 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 302.26 163.83 180)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify right)
+		)
+		(uuid "912b1f34-b85a-44df-9f11-657dbd0465f4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 302.26 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RX"
+		(shape bidirectional)
+		(at 302.26 118.11 180)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify right)
+		)
+		(uuid "91dda977-ee6d-48df-94de-7c6dc9c4bb85")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 302.26 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "USB_ST"
+		(shape bidirectional)
+		(at 168.91 179.07 180)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify right)
+		)
+		(uuid "b6fcef48-7c2c-41f3-9588-bde4bda4c20f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 168.91 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "TX"
+		(shape bidirectional)
+		(at 302.26 95.25 180)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify right)
+		)
+		(uuid "b7743148-d051-4f0a-a364-7e3b5d572fe7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 302.26 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "VEXT"
+		(shape bidirectional)
+		(at 173.99 95.25 180)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify right)
+		)
+		(uuid "cd0b4dab-0288-4b0c-86d7-4232f40232ed")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.99 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "V33"
+		(shape bidirectional)
+		(at 173.99 72.39 180)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify right)
+		)
+		(uuid "d688dc78-21d2-464e-a553-8acf363370c6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.99 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CHG_IN"
+		(shape bidirectional)
+		(at 45.72 118.11 180)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify right)
+		)
+		(uuid "d8f8e3c6-b71e-4233-b5bb-9b39488b3e66")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.72 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "TS"
+		(shape bidirectional)
+		(at 302.26 140.97 180)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify right)
+		)
+		(uuid "dab60e40-5456-4ad1-a071-700fb949a80d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 302.26 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SYS"
+		(shape bidirectional)
+		(at 45.72 163.83 180)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify right)
+		)
+		(uuid "fd123dff-5e2c-40d9-a717-f31f8f732fd4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.72 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PIX_IN"
+		(shape bidirectional)
+		(at 173.99 118.11 180)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify right)
+		)
+		(uuid "fd3252b8-0ebd-4f58-b97c-d7db9fee75d8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.99 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ONE:TP6")
+		(at 186.69 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "16770ab3-9085-5314-a20d-42f33802aa93")
+		(property "Reference" "TP6"
+			(at 186.69 66.675 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D1.5"
+			(at 186.69 78.105 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 186.69 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 186.69 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 186.69 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "PCB copper"
+			(at 186.69 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9a8a59b9-6c63-4c76-94d0-05e68c7ed03a")
+		)
+		(instances
+			(project "Ion S3"
+				(path "/683bb4e4-639e-5281-b19d-d9d1c90f14fc/73c5793d-db3a-5df0-b13c-f9f30afc40d3"
+					(reference "TP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ONE:TP9")
+		(at 186.69 140.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1c142821-3961-503a-b254-8a8ddb8d342f")
+		(property "Reference" "TP9"
+			(at 186.69 135.255 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D1.5"
+			(at 186.69 146.685 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 186.69 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 186.69 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 186.69 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "PCB copper"
+			(at 186.69 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5aef3328-23fe-4df4-a84f-f3760dd87f80")
+		)
+		(instances
+			(project "Ion S3"
+				(path "/683bb4e4-639e-5281-b19d-d9d1c90f14fc/73c5793d-db3a-5df0-b13c-f9f30afc40d3"
+					(reference "TP9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ONE:TP12")
+		(at 314.96 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "31d35ba9-969e-5df1-8297-c92dfde0ca06")
+		(property "Reference" "TP12"
+			(at 314.96 89.535 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D1.5"
+			(at 314.96 100.965 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 314.96 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 314.96 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 314.96 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 314.96 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "PCB copper"
+			(at 314.96 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "679ac2e9-1ef3-43b5-bac4-e2500bcac066")
+		)
+		(instances
+			(project "Ion S3"
+				(path "/683bb4e4-639e-5281-b19d-d9d1c90f14fc/73c5793d-db3a-5df0-b13c-f9f30afc40d3"
+					(reference "TP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ONE:TP2")
+		(at 58.42 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3805b95f-b49c-5cdb-b53d-cfab44178ab7")
+		(property "Reference" "TP2"
+			(at 58.42 89.535 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D1.5"
+			(at 58.42 100.965 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 58.42 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 58.42 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 58.42 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "PCB copper"
+			(at 58.42 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a5c55a75-6c05-424a-ae5e-a36fdd7edd08")
+		)
+		(instances
+			(project "Ion S3"
+				(path "/683bb4e4-639e-5281-b19d-d9d1c90f14fc/73c5793d-db3a-5df0-b13c-f9f30afc40d3"
+					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ONE:TP10")
+		(at 186.69 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3bad842a-b6b4-5a26-9f09-05d7eb784bb5")
+		(property "Reference" "TP10"
+			(at 186.69 158.115 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D1.5"
+			(at 186.69 169.545 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 186.69 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 186.69 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 186.69 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "PCB copper"
+			(at 186.69 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9147f4d1-6036-45e8-a0a8-85b3ae616830")
+		)
+		(instances
+			(project "Ion S3"
+				(path "/683bb4e4-639e-5281-b19d-d9d1c90f14fc/73c5793d-db3a-5df0-b13c-f9f30afc40d3"
+					(reference "TP10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ONE:TP15")
+		(at 314.96 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3c42e25c-c8f6-512e-af76-3e07e1ae3363")
+		(property "Reference" "TP15"
+			(at 314.96 158.115 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D1.5"
+			(at 314.96 169.545 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 314.96 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 314.96 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 314.96 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 314.96 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "PCB copper"
+			(at 314.96 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e96498ad-b388-4b54-b770-6418d85197b9")
+		)
+		(instances
+			(project "Ion S3"
+				(path "/683bb4e4-639e-5281-b19d-d9d1c90f14fc/73c5793d-db3a-5df0-b13c-f9f30afc40d3"
+					(reference "TP15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ONE:TP7")
+		(at 186.69 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "40001941-8d61-5d45-a4bb-f27db5dd9d44")
+		(property "Reference" "TP7"
+			(at 186.69 89.535 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D1.5"
+			(at 186.69 100.965 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 186.69 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 186.69 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 186.69 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "PCB copper"
+			(at 186.69 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a4230aaa-eb6e-4f8f-ba2e-a43adf9bf216")
+		)
+		(instances
+			(project "Ion S3"
+				(path "/683bb4e4-639e-5281-b19d-d9d1c90f14fc/73c5793d-db3a-5df0-b13c-f9f30afc40d3"
+					(reference "TP7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ONE:TP1")
+		(at 58.42 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4b65b9a7-50ef-5fe1-952e-c943d4ffa019")
+		(property "Reference" "TP1"
+			(at 58.42 66.675 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D1.5"
+			(at 58.42 78.105 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 58.42 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 58.42 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 58.42 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "PCB copper"
+			(at 58.42 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b2731932-5cfa-4c07-89e0-943cf0abf3aa")
+		)
+		(instances
+			(project "Ion S3"
+				(path "/683bb4e4-639e-5281-b19d-d9d1c90f14fc/73c5793d-db3a-5df0-b13c-f9f30afc40d3"
+					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ONE:TP11")
+		(at 314.96 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "538c43b0-1c7d-5818-b83f-36c9701430cb")
+		(property "Reference" "TP11"
+			(at 314.96 66.675 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D1.5"
+			(at 314.96 78.105 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 314.96 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 314.96 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 314.96 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 314.96 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "PCB copper"
+			(at 314.96 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "571c6300-427a-456a-99bc-9074de49262b")
+		)
+		(instances
+			(project "Ion S3"
+				(path "/683bb4e4-639e-5281-b19d-d9d1c90f14fc/73c5793d-db3a-5df0-b13c-f9f30afc40d3"
+					(reference "TP11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ONE:TP14")
+		(at 314.96 140.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "67fe1f24-d80a-5598-b50e-eeb006f8eb69")
+		(property "Reference" "TP14"
+			(at 314.96 135.255 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D1.5"
+			(at 314.96 146.685 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 314.96 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 314.96 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 314.96 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 314.96 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "PCB copper"
+			(at 314.96 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2192edd0-c589-452c-b245-0637b5e7e673")
+		)
+		(instances
+			(project "Ion S3"
+				(path "/683bb4e4-639e-5281-b19d-d9d1c90f14fc/73c5793d-db3a-5df0-b13c-f9f30afc40d3"
+					(reference "TP14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ONE:TP13")
+		(at 314.96 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6dabab55-6a4a-55f1-8514-6f8d0cd2ea96")
+		(property "Reference" "TP13"
+			(at 314.96 112.395 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D1.5"
+			(at 314.96 123.825 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 314.96 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 314.96 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 314.96 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 314.96 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "PCB copper"
+			(at 314.96 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "185f5f7c-3c23-47ec-a649-a7d41a41acda")
+		)
+		(instances
+			(project "Ion S3"
+				(path "/683bb4e4-639e-5281-b19d-d9d1c90f14fc/73c5793d-db3a-5df0-b13c-f9f30afc40d3"
+					(reference "TP13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ONE:TP3")
+		(at 58.42 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9286ad35-84e4-5e38-b3e3-9a7ecdae11fd")
+		(property "Reference" "TP3"
+			(at 58.42 112.395 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D1.5"
+			(at 58.42 123.825 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 58.42 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 58.42 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 58.42 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "PCB copper"
+			(at 58.42 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c87a989f-9c87-4966-832e-58517fad2450")
+		)
+		(instances
+			(project "Ion S3"
+				(path "/683bb4e4-639e-5281-b19d-d9d1c90f14fc/73c5793d-db3a-5df0-b13c-f9f30afc40d3"
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ONE:TP8")
+		(at 186.69 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "94689b3a-85f2-506f-80dd-ef3cb9f20dfe")
+		(property "Reference" "TP8"
+			(at 186.69 112.395 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D1.5"
+			(at 186.69 123.825 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 186.69 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 186.69 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 186.69 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "PCB copper"
+			(at 186.69 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7563db1e-c00a-462a-9841-ed22f6684590")
+		)
+		(instances
+			(project "Ion S3"
+				(path "/683bb4e4-639e-5281-b19d-d9d1c90f14fc/73c5793d-db3a-5df0-b13c-f9f30afc40d3"
+					(reference "TP8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ONE:TP16")
+		(at 181.61 179.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "973c2547-ca47-589b-b9cd-4f70eff6d0a7")
+		(property "Reference" "TP16"
+			(at 181.61 173.355 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D1.5"
+			(at 181.61 184.785 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 181.61 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 181.61 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 181.61 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "PCB copper"
+			(at 181.61 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7e05f770-bee3-42fe-a8e7-a7cb075bb24b")
+		)
+		(instances
+			(project "Ion S3"
+				(path "/683bb4e4-639e-5281-b19d-d9d1c90f14fc/73c5793d-db3a-5df0-b13c-f9f30afc40d3"
+					(reference "TP16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ONE:TP5")
+		(at 58.42 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ca49dbd3-b3a4-5f10-bb6d-ea8d6da8057f")
+		(property "Reference" "TP5"
+			(at 58.42 158.115 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D1.5"
+			(at 58.42 169.545 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 58.42 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 58.42 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 58.42 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "PCB copper"
+			(at 58.42 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eaa378b6-d6c4-4e8d-9107-f72668fecf31")
+		)
+		(instances
+			(project "Ion S3"
+				(path "/683bb4e4-639e-5281-b19d-d9d1c90f14fc/73c5793d-db3a-5df0-b13c-f9f30afc40d3"
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ONE:TP4")
+		(at 58.42 140.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ca4a36f1-cc50-5425-b059-823fd21c951b")
+		(property "Reference" "TP4"
+			(at 58.42 135.255 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D1.5"
+			(at 58.42 146.685 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 58.42 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 58.42 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 58.42 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "PCB copper"
+			(at 58.42 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7c4fefa1-b0c9-40f4-be20-973d09bd0115")
+		)
+		(instances
+			(project "Ion S3"
+				(path "/683bb4e4-639e-5281-b19d-d9d1c90f14fc/73c5793d-db3a-5df0-b13c-f9f30afc40d3"
+					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

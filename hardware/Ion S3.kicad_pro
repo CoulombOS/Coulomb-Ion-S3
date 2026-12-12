@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "filename": "Ion S3.kicad_pro",
+    "version": 3
+  },
+  "schematic": {
+    "page_layout_descr_file": "${KIPRJMOD}/Coulomb.kicad_wks",
+    "bus_aliases": {},
+    "legacy_lib_dir": "",
+    "legacy_lib_list": [],
+    "top_level_sheets": [
+      {
+        "filename": "Ion S3.kicad_sch",
+        "name": "Ion S3",
+        "uuid": "00000000-0000-0000-0000-000000000000"
+      }
+    ]
+  },
+  "sheets": [],
+  "text_variables": {},
+  "erc": {
+    "rule_severities": {
+      "single_global_label": "warning",
+      "four_way_junction": "warning",
+      "footprint_filter": "warning",
+      "simulation_model_issue": "warning"
+    }
+  }
+}

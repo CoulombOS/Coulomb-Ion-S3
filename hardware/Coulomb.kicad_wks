@@ -1,0 +1,4 @@
+(page_layout
+ (setup (textsize 1.5 1.5) (linewidth 0.18) (textlinewidth 0.15)
+ (left_margin 9) (right_margin 9) (top_margin 9) (bottom_margin 9))
+ (rect (start 0 0 ltcorner) (end 0 0 rbcorner)))

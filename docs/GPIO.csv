@@ -1,0 +1,42 @@
+Module pad,GPIO or supply,Function,Constraint,Header positions
+1,GND,Ground,Ground plane,
+2,3V3,Logic supply,U4 with local bypass and bulk,
+3,EN,RESET SW1,10k up 1uF to ground,
+4,4,A2,ADC1_CH3,J5.4
+5,5,A3,ADC1_CH4,J5.5
+6,6,A4 / Servo 1,ADC1_CH5 or LEDC PWM via R17,J5.6 J9.3
+7,7,A5 / Servo 2,ADC1_CH6 or LEDC PWM via R18,J5.7 J10.3
+8,15,MISO,SPI input via matrix,J6.4
+9,16,SCK,SPI clock via matrix,J6.5
+10,17,IN1,5V tolerant input via U7 only,J7.4
+11,18,IN2,5V tolerant input via U7 only,J7.5
+12,8,VBAT sense,ADC1_CH7 200k/200k divider + 100nF,
+13,19,USB D-,Native USB serial/JTAG or USB device,
+14,20,USB D+,Native USB serial/JTAG or USB device,
+15,3,Strap,Leave isolated from user loads / JTAG strap,
+16,46,Strap,Default low input only / download mode,
+17,9,Light,ADC1_CH8 sensor Q1 sample with LEDs blanked,
+18,10,CS,SPI select,J6.2
+19,11,Touch 1,T11 copper pad via 470 ohm,
+20,12,Touch 2,T12 copper pad via 470 ohm,
+21,13,Touch 3,T13 copper pad via 470 ohm,
+22,14,MOSI,SPI data via matrix,J6.3
+23,21,Buzzer,LEDC PWM 4kHz passive piezo,
+24,47,Button A,Active low via 1k + pull-up. Shared with J7.6,J7.6
+25,48,Button B,Active low via 1k + pull-up. Shared with J7.7,J7.7
+26,45,Matrix supply enable,10k external low at reset. Gates U9 and U6 via R43/SW5 plus U11 via R46. No external access,
+27,0,Boot SW2,10k pull-up. Hold low while resetting to recover by USB,
+28,35,Reserved,N8R8 octal PSRAM,
+29,36,Reserved,N8R8 octal PSRAM,
+30,37,Reserved,N8R8 octal PSRAM,
+31,38,Mic clock,I2S0 PDM RX clock output,
+32,39,Mic data,I2S0 PDM RX data input,
+33,40,RGB DIN,RMT via U6. Hold low before power-up and while off,
+34,41,SDA,I2C0 U2 + Qwiic + header,J6.6 J3.3 J4.3
+35,42,SCL,I2C0 U2 + Qwiic + header,J6.7 J3.4 J4.4
+36,44,RX,UART0 recovery and user serial,J7.2
+37,43,TX,UART0 ROM boot messages,J7.3
+38,2,A1,ADC1_CH1,J5.3
+39,1,A0,ADC1_CH0,J5.2
+40,GND,Ground,Ground plane,
+41,EP,Ground,Exposed module pad,

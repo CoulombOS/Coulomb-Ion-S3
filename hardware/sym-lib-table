@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "ONE") (type "KiCad") (uri "${KIPRJMOD}/ONE.kicad_sym") (options "") (descr "Ion S3 components"))
+)

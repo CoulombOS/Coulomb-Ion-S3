@@ -1,0 +1,668 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "683bb4e4-639e-5281-b19d-d9d1c90f14fc")
+	(paper "A3")
+	(title_block
+		(title "Ion S3   /   Engineering index")
+		(date "2026-12-13")
+		(rev "A3 RC3")
+		(company "Coulomb Team")
+		(comment 1 "Drawn by Anas Wagih")
+		(comment 2 "Review assigned to Anas Wagih")
+		(comment 3 "Review pending / 13 Dec 2026")
+	)
+	(lib_symbols)
+	(text "ESP32-S3    /    reset    /    ROM recovery    /    battery sense"
+		(exclude_from_sim no)
+		(at 29.21 74.93 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "00be470e-0655-48c4-b3e8-a0b0044b2304")
+	)
+	(text "04     Motion, sound and touch"
+		(exclude_from_sim no)
+		(at 223.52 115.57 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "0bdca3c1-8b4c-4371-a942-d8494391f8f2")
+	)
+	(text "05     Maker connections"
+		(exclude_from_sim no)
+		(at 29.21 166.37 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "0dd2aea8-e3e7-4e51-ad34-9449c6a7a36d")
+	)
+	(text "USB500 input   /   protected 1S battery   /   J11.3 independent servo supply   /   SW5 display OFF or AUTO"
+		(exclude_from_sim no)
+		(at 20.32 255.27 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "233248ee-da69-4b1e-84bf-3054eac0ab35")
+	)
+	(text "COULOMB     /     A3     +     01"
+		(exclude_from_sim no)
+		(at 325.12 21.59 0)
+		(effects
+			(font
+				(size 1.78 1.78)
+				(color 255 73 45 1)
+			)
+			(justify left)
+		)
+		(uuid "280dc933-73e2-40ec-bad0-ba0d5dd32927")
+	)
+	(text "USB-C    /    input selection    /    single-cell charging"
+		(exclude_from_sim no)
+		(at 223.52 74.93 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "4a095f1b-12dd-4c86-9bc5-17fdf4679be5")
+	)
+	(text "Buck-boost    /    current limits    /    RGB override"
+		(exclude_from_sim no)
+		(at 29.21 125.73 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "510f1e61-4e8a-43e3-8d11-0706f0ec6783")
+	)
+	(text "Power path"
+		(exclude_from_sim no)
+		(at 217.17 209.55 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 255 73 45 1)
+			)
+			(justify left)
+		)
+		(uuid "65ad7fe9-b26a-42f3-8186-f19226b3404a")
+	)
+	(text "06     5 x 9 RGB display"
+		(exclude_from_sim no)
+		(at 223.52 166.37 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "739f423e-29e0-4b3e-aa69-387e527cd780")
+	)
+	(text "01     Compute and boot"
+		(exclude_from_sim no)
+		(at 29.21 64.77 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "80f864e8-6ecb-4ca6-9225-ca930e82833e")
+	)
+	(text "Reviewer   Anas Wagih    /    sign-off pending"
+		(exclude_from_sim no)
+		(at 207.01 280.67 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "86735797-d106-49c0-8e1c-22b7d0074a74")
+	)
+	(text "45 RGB pixels    /    single data chain    /    local bypass"
+		(exclude_from_sim no)
+		(at 223.52 176.53 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "885b4aef-5ef1-4ba7-bdf3-9cd7e6ed45a5")
+	)
+	(text "Ion S3   /   Engineering index"
+		(exclude_from_sim no)
+		(at 19.05 21.59 0)
+		(effects
+			(font
+				(size 3.25 3.25)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "8f9accf8-c177-4985-8e20-a3008e95de4b")
+	)
+	(text "02     USB-C and battery power"
+		(exclude_from_sim no)
+		(at 223.52 64.77 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "925e1fa6-fc44-4530-9437-d1bae9a8f4c8")
+	)
+	(text "Drawn by Anas Wagih"
+		(exclude_from_sim no)
+		(at 151.13 280.67 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "93d10427-a07b-428b-aea0-e8cff0c3cf20")
+	)
+	(text "J1 or J11.2  >  U3  >  SYS  >  U4  >  V33  >  U8  >  VEXT"
+		(exclude_from_sim no)
+		(at 217.17 223.52 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "9ce11b05-02bb-4951-abf2-d2ba7d1d651a")
+	)
+	(text "07     Test access and bring-up"
+		(exclude_from_sim no)
+		(at 29.21 217.17 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "9e61bc7e-06f0-4eee-8349-970c253ccb82")
+	)
+	(text "13 DEC 2026     /     01   OF   08"
+		(exclude_from_sim no)
+		(at 331.47 280.67 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "a2ecbc25-c28e-4a24-bac5-e5c0cb73623e")
+	)
+	(text "IMU    /    PDM    /    light    /    buttons    /    touch    /    sound"
+		(exclude_from_sim no)
+		(at 223.52 125.73 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "b8cc2562-5098-47de-ace0-8685cf6a8c93")
+	)
+	(text "SYS > U9 / EXT5 > U11   >   diode OR   >   U5   >   VRGB"
+		(exclude_from_sim no)
+		(at 217.17 234.95 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "bcf757b9-de62-4558-835e-ab489fcf96f9")
+	)
+	(text "03     Logic and display power"
+		(exclude_from_sim no)
+		(at 29.21 115.57 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "c5cef1e3-cddd-49ec-8064-898a4a2804dd")
+	)
+	(text "Prototype electrical definition. Electrical and thermal qualification required before release."
+		(exclude_from_sim no)
+		(at 20.32 266.7 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "cc42172a-1bf2-44ab-8bff-528064636df3")
+	)
+	(text "A3    /    Engineering sample     +     ESP32-S3-WROOM-1-N8R8     +     45 individually addressable RGB pixels"
+		(exclude_from_sim no)
+		(at 19.05 30.48 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "d20dbec6-9a55-47dd-aece-fff647e82bd4")
+	)
+	(text "16 test points    /    commissioning    /    board NTC"
+		(exclude_from_sim no)
+		(at 29.21 227.33 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "d6048123-a675-4743-b7fa-b58dfbc59147")
+	)
+	(text "COULOMB TEAM    /    Ion S3    +    Engineering sample A3 RC3"
+		(exclude_from_sim no)
+		(at 19.05 280.67 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "f29119c6-299a-47bc-a81f-dca0483f9927")
+	)
+	(text "Analog    /    SPI    /    serial    /    two Qwiic    /    servos"
+		(exclude_from_sim no)
+		(at 29.21 176.53 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+				(color 21 21 28 1)
+			)
+			(justify left)
+		)
+		(uuid "ff6ba376-a837-45c3-8666-6047ccfca82f")
+	)
+	(polyline
+		(pts
+			(xy 19.05 274.32) (xy 400.05 274.32)
+		)
+		(stroke
+			(width 0.2)
+			(type default)
+			(color 160 158 157 1)
+		)
+		(uuid "3c31015f-6caa-45dd-bfb5-1139947756eb")
+	)
+	(polyline
+		(pts
+			(xy 19.05 36.83) (xy 400.05 36.83)
+		)
+		(stroke
+			(width 0.55)
+			(type default)
+			(color 255 73 45 1)
+		)
+		(uuid "730b8e41-699a-4189-989f-c6356a9fccb0")
+	)
+	(polyline
+		(pts
+			(xy 217.17 214.63) (xy 393.7 214.63)
+		)
+		(stroke
+			(width 0.2)
+			(type default)
+			(color 160 158 157 1)
+		)
+		(uuid "980585db-83d3-4052-8965-2e8879937251")
+	)
+	(sheet
+		(at 215.9 54.61)
+		(size 179.07 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "39954579-8668-566e-9db2-194a1d45fef1")
+		(property "Sheetname" "USB-C and battery power"
+			(at 304.8 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sheetfile" "Input.kicad_sch"
+			(at 304.8 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Ion S3"
+				(path "/683bb4e4-639e-5281-b19d-d9d1c90f14fc"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 21.59 54.61)
+		(size 179.07 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4f8fea70-3ff8-5274-9c6a-37b850e5f0b3")
+		(property "Sheetname" "Compute and boot"
+			(at 110.49 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sheetfile" "Core.kicad_sch"
+			(at 110.49 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Ion S3"
+				(path "/683bb4e4-639e-5281-b19d-d9d1c90f14fc"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 21.59 207.01)
+		(size 179.07 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "73c5793d-db3a-5df0-b13c-f9f30afc40d3")
+		(property "Sheetname" "Test access and bring-up"
+			(at 110.49 204.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sheetfile" "Test.kicad_sch"
+			(at 110.49 238.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Ion S3"
+				(path "/683bb4e4-639e-5281-b19d-d9d1c90f14fc"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 21.59 105.41)
+		(size 179.07 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "84901d4d-9689-556d-85cb-e4180ac5ec9f")
+		(property "Sheetname" "Logic and display power"
+			(at 110.49 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sheetfile" "Rails.kicad_sch"
+			(at 110.49 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Ion S3"
+				(path "/683bb4e4-639e-5281-b19d-d9d1c90f14fc"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 21.59 156.21)
+		(size 179.07 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a77bcf3b-9583-543b-97fa-179ccbb07c36")
+		(property "Sheetname" "Maker connections"
+			(at 110.49 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sheetfile" "Expansion.kicad_sch"
+			(at 110.49 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Ion S3"
+				(path "/683bb4e4-639e-5281-b19d-d9d1c90f14fc"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 215.9 156.21)
+		(size 179.07 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ca7ec333-c040-548a-b160-b97692992c03")
+		(property "Sheetname" "5 x 9 RGB display"
+			(at 304.8 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sheetfile" "Pixels.kicad_sch"
+			(at 304.8 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Ion S3"
+				(path "/683bb4e4-639e-5281-b19d-d9d1c90f14fc"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 215.9 105.41)
+		(size 179.07 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fefec8a6-aa6a-566f-8ee2-a72a6bbe3bdc")
+		(property "Sheetname" "Motion, sound and touch"
+			(at 304.8 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sheetfile" "Sensors.kicad_sch"
+			(at 304.8 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Ion S3"
+				(path "/683bb4e4-639e-5281-b19d-d9d1c90f14fc"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)
