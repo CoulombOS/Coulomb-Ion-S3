@@ -1,0 +1,85 @@
+{
+  "units": {
+    "length": "mm",
+    "volume": "mm^3"
+  },
+  "design_parameter": {
+    "board_width": 65.0,
+    "board_height": 60.0,
+    "pcb": 1.6,
+    "body_clearance": 0.55,
+    "antenna_extension": 6.9,
+    "wall": 1.8,
+    "floor": 1.8,
+    "roof": 1.6,
+    "base_z": -7.6,
+    "lid_z": 6.8,
+    "seam": -1.6,
+    "post_radius": 2.15,
+    "bolt_diameter": 2.45,
+    "nut_flats": 4.4,
+    "nut_depth": 2.0,
+    "edge_break": 0.4,
+    "build_size": 100.0
+  },
+  "derived_parameter": {
+    "mounts": [
+      [
+        7.8,
+        6.6
+      ],
+      [
+        57.2,
+        6.6
+      ],
+      [
+        57.2,
+        53.4
+      ],
+      [
+        7.8,
+        53.4
+      ]
+    ],
+    "display_and_touch": [
+      21.35,
+      6.88,
+      56.9,
+      37.08
+    ],
+    "edge_access": [
+      11.2,
+      51.15
+    ],
+    "microphone": [
+      54.6,
+      32.55
+    ],
+    "piezo": [
+      31.55,
+      45.36
+    ],
+    "column_spacing": 49.4,
+    "row_spacing": 46.8
+  },
+  "geometry": {
+    "tray": {
+      "size": [
+        76.6,
+        64.7,
+        6.0
+      ],
+      "volume": 9710.04,
+      "solid_count": 1
+    },
+    "face": {
+      "size": [
+        76.6,
+        64.7,
+        8.4
+      ],
+      "volume": 6286.94,
+      "solid_count": 1
+    }
+  }
+}
