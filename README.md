@@ -3,7 +3,7 @@
   <img src="images/ion-s3-signature.svg" width="232" alt="Ion S3 by Coulomb">
 </picture></p>
 <p align="center"><strong>Wireless sensing, tinyML and interactive projects</strong><br>Designed by Anas Wagih</p>
-<p align="center"><a href="docs/Ion-S3-Datasheet.pdf">Datasheet · Rev 01 · 32 pages</a> · <a href="docs/Ion-S3-Schematics.pdf">Schematics</a> · <a href="docs/GPIO.csv">GPIO map</a> · <a href="docs/Headers.csv">Header pinout</a> · <a href="LICENSE">CERN-OHL-S-2.0</a></p>
+<p align="center"><a href="docs/Ion-S3-Datasheet.pdf">Datasheet · Rev 01 · 32 pages</a> · <a href="docs/Ion-S3-Schematics.pdf">Schematics</a> · <a href="docs/GPIO.csv">GPIO map</a> · <a href="docs/Headers.csv">Header pinout</a> · <a href="enclosure/">Enclosure</a> · <a href="LICENSE">CERN-OHL-S-2.0</a></p>
 
 <p align="center"><img src="images/ion-s3-hero.png" width="600" alt="Ion S3 with the antenna to the left, five rows of RGB pixels and three touch controls"></p>
 
@@ -61,6 +61,12 @@ Start with **SW5 OFF**, the battery disconnected and no loads attached. Use a su
 - **Servos** — Supply regulated 5 V separately at J11.3 with ground on J11.1. A4 and A5 share their pins with the servo signals.
 
 <p align="center"><img src="images/ion-s3-profile.png" width="480" alt="Angled view of the Ion S3 assembly"></p>
+
+## Printable enclosure
+
+<p align="center"><a href="enclosure/"><img src="enclosure/renders/assembled.png" width="520" alt="Facet enclosure with Ion S3 installed"></a></p>
+
+The **Facet** case uses two prints and four M2 screws. The open face keeps the RGB matrix, touch pads and headers accessible. The radio sits in its own side bay. [Print files, fit checks and assembly instructions](enclosure/)
 
 ## Read the schematics
 
