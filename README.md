@@ -2,7 +2,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="images/ion-s3-reverse.svg">
   <img src="images/ion-s3-signature.svg" width="232" alt="Ion S3 by Coulomb">
 </picture></p>
-<p align="center"><strong>Wireless sensing, tinyML and interactive projects</strong><br>Designed by Anas Wagih</p>
+<p align="center"><strong>Wireless sensing, tinyML and interactive projects</strong><br>Designed by Coulomb</p>
 <p align="center"><a href="docs/Ion-S3-Datasheet.pdf">Datasheet · Rev 01 · 32 pages</a> · <a href="docs/Ion-S3-Schematics.pdf">Schematics</a> · <a href="docs/GPIO.csv">GPIO map</a> · <a href="docs/Headers.csv">Header pinout</a> · <a href="enclosure/">Enclosure</a> · <a href="LICENSE">CERN-OHL-S-2.0</a></p>
 
 <p align="center"><img src="images/ion-s3-hero.png" width="600" alt="Ion S3 with the antenna to the left, five rows of RGB pixels and three touch controls"></p>
